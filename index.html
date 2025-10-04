@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Platillos Veracruzanos — Proyecto Universitario</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Platillos Veracruzanos</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#intro">Inicio</a></li>
+          <li><a href="#gallery">Recetas</a></li>
+          <li><a href="#equipo">Integrantes</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="intro">
+      <h2>Bienvenido</h2>
+      <p>Este es un proyecto universitario dedicado a los platillos tradicionales de Veracruz. Aquí encontrarás recetas, imágenes y descripciones de la gastronomía veracruzana.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>Recetas</h2>
+      <div class="cards" id="cards"><!-- Cards JS --></div>
+    </section>
+
+    <section id="receta">
+      <h2>Receta seleccionada</h2>
+      <div id="detalle" class="detalle"><p>Selecciona un platillo para ver la receta completa.</p></div>
+    </section>
+
+    <section id="equipo">
+      <h2>Integrantes del proyecto</h2>
+      <ul class="equipo-lista">
+        
+        <li>Cesar Rodrigo</li>
+        <li>Abraham Lagunes </li>
+        <li>Miguel Contreras</li>
+      </ul>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería de Imágenes</h2>
+      <div class="img-grid">
+        <img src="images/huachinango.jpg" alt="huachinango.jpg">
+        <img src="images/arroz_tumbada.jpg" alt="arroz_tumbada.jpg">
+        <img src="images/picadas.jpg" alt="picadas.jpg">
+        <img src="images/chilpachole.jpg" alt="chilpachole.jpg">
+        <img src="images/tamales.jpg" alt="tamales.jpg">
+        <img src="images/cafe.jpg" alt="cafe.jpg">
+
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="contactForm">
+        <label>Nombre:<br><input type="text" id="nombre" required></label><br>
+        <label>Email:<br><input type="email" id="email" required></label><br>
+        <label>Mensaje:<br><textarea id="mensaje" required></textarea></label><br>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; COMIDA VERACRUZANA 2025  — EL SAZON DE VERACRUZ</small>
+      <div class="social">
+        <a href="https://facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook" class="icon"></a>
+        <a href="https://instagram.com" target="_blank"><img src="images/instagram.png" alt="Instagram" class="icon"></a>
+        <a href="https://twitter.com" target="_blank"><img src="images/twitter.png" alt="Twitter" class="icon"></a>
+      </div>
+    </div>
+  </footer>
+
+  <template id="card-template">
+    <article class="card">
+      <img alt="" class="card-img" />
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <div class="card-actions">
+          <button class="btn ver-receta">Ver receta</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
